@@ -1,4 +1,4 @@
-# Booking.com Reviews Scrapper
+﻿# Booking.com Reviews Scrapper
 
 ![GitHub license](https://github.com/cwttaha347/booking.com-reviews-scrapper)
 ![Python version](https://img.shields.io/badge/python-3.7%2B-blue)
@@ -125,8 +125,8 @@ For support and inquiries, please open an issue on the GitHub repository.
 
 ## Author & Contact
 
-- **Author:** Muhammad Shamim
-- **GitHub:** [@m-shamim09](https://github.com/m-shamim09)
-- **Email:** [mshamim.work@gmail.com](mailto:mshamim.work@gmail.com)
-- **Profile:** https://github.com/m-shamim09
+- **Author:** Agentic Saim
+- **GitHub:** [@agentic-saim09](https://github.com/agentic-saim09)
+- **Email:** [agenticsaim.work@gmail.com](mailto:agenticsaim.work@gmail.com)
+- **Profile:** https://github.com/agentic-saim09
 

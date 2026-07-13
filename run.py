@@ -1,6 +1,6 @@
-"""
+﻿"""
 Booking.com Reviews Scraper
-Developed by Muhammad Taha
+Developed by Agentic Saim
 """
 
 import argparse
